@@ -5,9 +5,16 @@ package org.example;
 
 public class Main {
     public static void main(String[] args) {
-        Product product = new Product("Notebook", 10.00);
+        ProductService service = new ProductService();
+        service.addProduct(new Book("Java Programming", 45.00, "John Smith"));
+        service.addProduct(new Software("Video Editor", 80.00, "Annual"));
+        service.addProduct(new Product("Notebook", 10.00));
+        service.addProduct(new Electronics("Headphones", 100.00, 24));
+        service.addProduct(new Electronics("Laptop", 200.00, 12));
 
-        System.out.println(product);
-        System.out.println(product.calculatePrice());
+        service.displayProducts();
+        System.out.printf("Total: %.2f%n", service.calculateTotal());
+
+
     }
 }
