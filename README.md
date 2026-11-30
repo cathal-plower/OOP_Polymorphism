@@ -9,3 +9,4 @@
    It tells the compiler a method is overriding a parent method and helps catch mistakes.
 5. Why didn't ProductService need changing?
    Because Electronics extends Product, so it works with the existing code through inheritance and polymorphism.
+...
