@@ -1,5 +1,5 @@
 
-1. Reference type vs object type
+1. Reference type vs object type[Book.java](src/main/java/org/example/Book.java)
    The reference type is Product, while the object type is Book. The reference controls what methods can be accessed, and the object type controls which overridden methods run.
 2. Why does p.getAuthor() fail?
    Because getAuthor() is not in the Product class. The compiler only checks methods available in the reference type.
